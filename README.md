@@ -8,11 +8,13 @@ This project aims to investigate how different asset allocations affect portfoli
 
 Through this analysis, I will apply programming, data analysis, and financial concepts to evaluate investment strategies.
 
-## Research Questions
+## Research Scope
 
-1. How do different asset classes compare in terms of historical risk and returns?
-2. How does diversification affect overall portfolio volatility?
-3. How do different portfolio allocations influence drawdowns and risk-adjusted performance?
+Did a hypothetical 60% U.S. equity / 40% U.S. bond portfolio experience a smaller maximum drawdown than a 100% U.S. equity portfolio? How did their cumulative returns and realized volatility compare?
+
+- **Test portfolio:** 60% in a broad U.S. equity ETF and 40% in a broad U.S. bond ETF.
+- **Benchmark:** 100% in the same U.S. equity ETF.
+- **Analysis period:** January 2020 through November 2026, measured in USD.
 
 ## Planned Methodology
 
