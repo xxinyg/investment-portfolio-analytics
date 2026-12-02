@@ -1,23 +1,11 @@
-# Winter Portfolio Learning Log
+### Bank of America — Investment Banking Job Simulation
+**Completed:** 2 December 2026
 
-## Bank of America Investment Banking Simulation
+**Skills practised:**
+- Analysed company financial performance and conducted SWOT analysis.
+- Evaluated strategic acquisition opportunities and potential synergies.
+- Built a discounted cash flow (DCF) valuation model.
+- Conducted WACC and terminal multiple sensitivity analyses.
+- Prepared an investment banking presentation and professional client communications.
 
-**Date:** 3–4 December 2026
-
-### What I worked on
-_To be completed._
-
-### Skills and concepts learned
-_To be completed._
-
-### Challenges I encountered
-_To be completed._
-
-### How I solved them
-_To be completed._
-
-### How I could apply these skills
-_To be completed._
-
-### Portfolio or interview talking points
-_To be completed._
+**Key takeaway:** Developed a better understanding of how financial analysis, valuation, and strategic recommendations support M&A decision-making.
