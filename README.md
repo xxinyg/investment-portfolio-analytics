@@ -10,17 +10,17 @@ Through this analysis, I will apply programming, data analysis, and financial co
 
 ## Research Scope
 
-Did a hypothetical 60% U.S. equity / 40% U.S. bond portfolio experience a smaller maximum drawdown than a 100% U.S. equity portfolio? How did their cumulative returns and realized volatility compare?
+Did a hypothetical 60% U.S. equity / 40% U.S. bond portfolio experience a smaller maximum drawdown than a 100% U.S. equity portfolio? How did their cumulative returns and realised volatility compare?
 
-- **Test portfolio:** 60% in a broad U.S. equity ETF and 40% in a broad U.S. bond ETF.
-- **Benchmark:** 100% in the same U.S. equity ETF.
+- **Test portfolio:** 60% Vanguard S&P 500 ETF (VOO) and 40% Vanguard Total Bond Market ETF (BND).
+- **Benchmark:** 100% Vanguard S&P 500 ETF (VOO).
 - **Analysis period:** January 2020 through November 2026, measured in USD.
 
 ## Planned Methodology
 
 - Collect and clean historical market data.
-- Calculate returns, volatility, and correlations.
-- Compare different portfolio allocations.
+- Calculate cumulative return, realised volatility, and maximum drawdown for both portfolios.
+- Compare the 60% VOO / 40% BND portfolio with the 100% VOO benchmark.
 - Visualise portfolio performance and risk.
 - Interpret findings and acknowledge limitations.
 
