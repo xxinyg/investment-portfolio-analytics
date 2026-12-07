@@ -18,6 +18,5 @@ The two pairs remained strongly correlated, and their spreads rarely narrowed af
 1. [Try the live Stock Correlation Explorer](https://stock-correlation-explorer.belovedpineapple9.chatgpt.site). ChatGPT built the explorer. The synthetic dataset lets you try the interface immediately.
 2. [Read the research report](reports/stock-pairs-research.md) for the method, all nine within-industry comparisons, figures, limitations, and reproduction steps.
 3. [Download the original adjusted-price CSV](data/pairs_prices_9stocks.csv) to reproduce the results in the explorer. The [full correlation ranking](data/stock-pair-correlations.csv) and both trace exports are in [data/](data/).
-4. [Read the learning log](learning-log.md) for the research decisions and verification steps.
 
 **Author:** Ou Xin Ying · Data Science and Economics, National University of Singapore
