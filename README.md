@@ -1,49 +1,23 @@
-# Investment Portfolio Analytics
+# Investment Portfolio Analytics | Stock Pairs Research
 
-An independent Python-based project exploring investment portfolio performance, risk, and diversification using historical financial market data.
+**Do unusually wide spreads between highly correlated stocks narrow within 20 trading sessions?**
 
-## Project Overview
+I screened 36 pairs across nine U.S. stocks in beverages, payments, and oil and gas. I ranked pairs by daily-return correlation in 2020–2023, then evaluated spread convergence from January 2024 through November 2026. Visa–Mastercard was the primary test and Chevron–ConocoPhillips was an exploratory follow-up.
 
-This project aims to investigate how different asset allocations affect portfolio performance and risk.
+| Pair | Development correlation | Evaluation correlation | Divergence signals that narrowed | Comparison dates that narrowed |
+|---|---:|---:|---:|---:|
+| Visa–Mastercard | 0.9179 | 0.8688 | 1 of 6 | 6 of 21 |
+| Chevron–ConocoPhillips | 0.8708 | 0.8104 | 1 of 5 | 10 of 22 |
 
-Through this analysis, I will apply programming, data analysis, and financial concepts to evaluate investment strategies.
+The two pairs remained strongly correlated, and their spreads rarely narrowed after divergence under the specified rule. The small signal counts and different starting distances make the comparisons descriptive.
 
-## Research Scope
+![Visa–Mastercard spread with the two-standard-deviation thresholds and retained divergence signals](figures/V-MA-spread.png)
 
-Did a hypothetical 60% U.S. equity / 40% U.S. bond portfolio experience a smaller maximum drawdown than a 100% U.S. equity portfolio? How did their cumulative returns and realised volatility compare?
+## Explore the project
 
-- **Test portfolio:** 60% Vanguard S&P 500 ETF (VOO) and 40% Vanguard Total Bond Market ETF (BND).
-- **Benchmark:** 100% Vanguard S&P 500 ETF (VOO).
-- **Analysis period:** January 2020 through November 2026, measured in USD.
+1. [Try the live Stock Correlation Explorer](https://stock-correlation-explorer.belovedpineapple9.chatgpt.site). ChatGPT built the explorer. The synthetic dataset lets you try the interface immediately.
+2. [Read the research report](reports/stock-pairs-research.md) for the method, all nine within-industry comparisons, figures, limitations, and reproduction steps.
+3. [Download the original adjusted-price CSV](data/pairs_prices_9stocks.csv) to reproduce the results in the explorer. The [full correlation ranking](data/stock-pair-correlations.csv) and both trace exports are in [data/](data/).
+4. [Read the learning log](learning-log.md) for the research decisions and verification steps.
 
-## Planned Methodology
-
-- Collect and clean historical market data.
-- Calculate cumulative return, realised volatility, and maximum drawdown for both portfolios.
-- Compare the 60% VOO / 40% BND portfolio with the 100% VOO benchmark.
-- Visualise portfolio performance and risk.
-- Interpret findings and acknowledge limitations.
-
-## Tools
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Jupyter Notebook
-
-## Project Structure
-
-- `data/` — Datasets
-- `notebooks/` — Python analysis
-- `figures/` — Visualisations
-- `reports/` — Final research report
-
-## Project Status
-
-In progress — December 2026.
-
-## Author
-
-Ou Xin Ying  
-B.Sc. Data Science and Economics, NUS College
+**Author:** Ou Xin Ying · Data Science and Economics, National University of Singapore
